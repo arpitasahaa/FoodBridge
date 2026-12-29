@@ -1,3 +1,4 @@
+
 # FoodBridge: Surplus Food Sharing Platform (SQAT Project)
 
 FoodBridge connects people who have leftover food with people who can deliver it to those in need.
